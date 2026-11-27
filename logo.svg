@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 上海璞洮光电科技有限公司 Logo：青铜鼎 × 玻璃质感 -->
+  <defs>
+    <!-- 玻璃鼎体渐变：通透的青绿色玻璃 -->
+    <linearGradient id="glassBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="rgba(160,225,205,0.45)"/>
+      <stop offset="55%" stop-color="rgba(95,185,165,0.55)"/>
+      <stop offset="100%" stop-color="rgba(45,135,120,0.70)"/>
+    </linearGradient>
+    <!-- 口沿玻璃渐变 -->
+    <linearGradient id="glassRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(190,240,220,0.75)"/>
+      <stop offset="100%" stop-color="rgba(95,185,165,0.55)"/>
+    </linearGradient>
+    <!-- 竖向高光带 -->
+    <linearGradient id="glassShine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.80)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 底部投影 -->
+  <ellipse cx="100" cy="180" rx="56" ry="7" fill="rgba(30,80,70,0.15)"/>
+
+  <!-- 三足（青铜鼎标志性三足） -->
+  <path d="M76 152 L68 178 L82 178 L85 154 Z" fill="rgba(70,150,135,0.65)" stroke="rgba(40,110,95,0.9)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M124 152 L115 178 L129 178 L132 154 Z" fill="rgba(70,150,135,0.65)" stroke="rgba(40,110,95,0.9)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M92 154 L92 178 L108 178 L108 154 Z" fill="rgba(70,150,135,0.45)" stroke="rgba(40,110,95,0.8)" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- 双耳（鼎口两侧的立耳） -->
+  <path d="M50 76 Q46 48 74 45 L74 62 Q61 62 61 76 Z" fill="rgba(170,230,210,0.45)" stroke="rgba(40,110,95,0.9)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M150 76 Q154 48 126 45 L126 62 Q139 62 139 76 Z" fill="rgba(170,230,210,0.45)" stroke="rgba(40,110,95,0.9)" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- 鼎腹（圆鼓腹） -->
+  <ellipse cx="100" cy="114" rx="64" ry="54" fill="url(#glassBody)" stroke="rgba(40,110,95,0.9)" stroke-width="2.5"/>
+
+  <!-- 口沿 -->
+  <ellipse cx="100" cy="72" rx="64" ry="13" fill="url(#glassRim)" stroke="rgba(40,110,95,0.9)" stroke-width="2.5"/>
+
+  <!-- 玻璃高光：左上方弧形反光 -->
+  <ellipse cx="80" cy="94" rx="21" ry="13" fill="rgba(255,255,255,0.55)" transform="rotate(-24 80 94)"/>
+  <!-- 中央竖向高光带 -->
+  <ellipse cx="100" cy="112" rx="7" ry="40" fill="url(#glassShine)" opacity="0.45"/>
+
+  <!-- 玻璃气泡（通透质感细节） -->
+  <circle cx="114" cy="130" r="4" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="1.6"/>
+  <circle cx="121" cy="119" r="2.4" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.2"/>
+  <circle cx="86" cy="124" r="2" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="1.1"/>
+</svg>
